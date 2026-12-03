@@ -11,6 +11,12 @@ export const RELEASES: {
   note?: string;
 }[] = [
   {
+    title: "Somebody Else",
+    cover: "/covers/Marfa_SomebodyElse_Cover.jpg",
+    link: "https://marfamusic.ffm.to/somebodyelse.OWE",
+    note: "Single • Out December 11",
+  },
+  {
     title: "We'll All Be Okay",
     cover: "/covers/MARFA_WellAllBeOkay_Cover.jpg",
     link: "https://marfamusic.ffm.to/wellallbeokay",
