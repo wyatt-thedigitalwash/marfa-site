@@ -95,7 +95,7 @@ Upcoming releases produced by 3-time Grammy Award nominated Jonathan Wilson (Daw
 - **Amazon Music:** https://music.amazon.com/artists/B0FHBWNFGM/marfa
 
 ### Release Smart Links
-- **Somebody Else:** https://marfamusic.ffm.to/somebodyelse.OWE (pre-save, out 12/11)
+- **Somebody Else:** https://marfamusic.ffm.to/somebodyelse.OWE
 - **If It Ain't You:** https://marfamusic.ffm.to/ifitaintyou
 - **A Million Ways:** https://ffm.to/amillionways
 - **American Blues:** https://ffm.to/americanblues -- **NEEDS VERIFICATION** (current link may be malformed)
@@ -112,6 +112,7 @@ Upcoming releases produced by 3-time Grammy Award nominated Jonathan Wilson (Daw
 
 | Title                                  | YouTube ID    |
 |----------------------------------------|---------------|
+| Somebody Else (Visualizer)             | `TeIPK4avMWU` |
 | Waco (Official Video)                  | `il1NyzRVrXs` |
 | American Blues (Official Video)         | `4lXVYpu6AS4` |
 | A Million Ways (Official Video)        | `61HJZ4YPEgI` |

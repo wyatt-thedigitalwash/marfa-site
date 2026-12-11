@@ -34,6 +34,7 @@ const breadcrumbJsonLd = {
 };
 
 const VIDEOS = [
+  { title: "Somebody Else (Visualizer)", id: "TeIPK4avMWU" },
   { title: "Waco (Official Video)", id: "il1NyzRVrXs" },
   { title: "Remedy (Official Video)", id: "OyFJG2io1ao" },
   { title: "Last Time Last (Official Video)", id: "rLGsD8E5vfs" },
