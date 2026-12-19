@@ -20,6 +20,9 @@ const TAGS: LabelTagConfig = {
   // (AW-17574370157) and the Meta Pixel (1858545644702596), so those are not
   // loaded directly -- that would double count.
   gtm: "GTM-5MF7DJ3X",
+  // Marfa's own pixel (added 2026-12-19). A different ID from the label pixel
+  // inside the container, so loading it directly does not double count.
+  metaPixels: ["1197747429479266"],
 };
 
 /** Inject scripts for every category the user has consented to. Additive only. */
